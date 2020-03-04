@@ -8,4 +8,4 @@ It works on designs that have come from Vivado and relies on a Tcl script to ext
 
 As written, the tool expects that the design was originally described in HDL and compiled using Vivado. Typically, the memory contents in Verilog are included using $readmemb() $readmemh() call in Verilog to read the memory initialization contents from a text file. This flow expects that and will allow you to supply a different memory contents file. It will then patch that file contents into the BRAM primitives in the bitstream.
 
-Originally created a BYU by Jonathan Orgill.
+
